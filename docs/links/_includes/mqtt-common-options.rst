@@ -30,3 +30,8 @@ keepAliveSecs (integer)
 	The keep-alive interval, in seconds, for the MQTT connection.
 	This is the maximum period between communications with the broker before the connection is considered lost.
 	Default: 60
+
+cleanSession (boolean)
+	If set to false, the broker keeps the subscription and queues QoS 1/2 messages while the client is offline.
+	Requires a stable ``clientId`` and broker-side persistent-session support; QoS 0 messages are never queued.
+	Default: true

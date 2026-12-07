@@ -176,6 +176,8 @@ public class MqttPacketLinkTest {
         m.put("connectionTimeoutSecs", 1);
         m.put("autoReconnect", autoReconnect);
         m.put("keepAliveSecs", 60);
+        m.put("tmConverterClassName", DefaultMqttToTmPacketConverter.class.getName());
+        m.put("tcConverterClassName", DefaultPreparedCommandToMqttConverter.class.getName());
         m.put("tcTopic", "tc");
         if (tmTopic != null) {
             m.put("tmTopic", tmTopic);
